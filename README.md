@@ -352,31 +352,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👤 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-
----
-
 ## 🙏 Acknowledgments
 
 - Dataset source: [Ethereum Fraud Detection Dataset](https://www.kaggle.com/datasets/vagifa/ethereum-frauddetection-dataset)
 - TensorFlow and Keras teams for the excellent deep learning framework
 - Scikit-learn for preprocessing and evaluation tools
 
----
-
-## 📞 Support
-
-If you have any questions or issues, please open an issue on GitHub or contact the author.
 
 ---
 
